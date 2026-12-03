@@ -1,9 +1,9 @@
 ﻿{
     "source_branch":  "feat/fp-01-prototipo-primeira-pessoa",
     "responsible":  "Maestro + Beacon",
-    "published_at":  "2026-12-03T03:03:23Z",
+    "published_at":  "2026-12-03T03:14:57Z",
     "rollback_command":  "powershell -ExecutionPolicy Bypass -File C:\\dev\\agent-workspace\\scripts\\publish-quitanda-3d.ps1 -Rollback",
     "app":  "Quitanda AI 3D",
-    "source_commit":  "0c70863",
+    "source_commit":  "a2d842d",
     "public_url":  "https://cduarte05.github.io/quitanda-ai-3d/"
 }
